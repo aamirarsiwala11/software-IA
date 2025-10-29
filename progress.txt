@@ -1,0 +1,6 @@
+2024-11-07 22:35:03 - Weight: 76.70 kg, Height: 1.80 m, BMI: 23.67, Body Fat: 16.58%
+2024-11-07 22:35:19 - Weight: 76.00 kg, Height: 1.80 m, BMI: 23.46, Body Fat: 16.32%
+2024-11-08 09:11:42 - Weight: 76.00 kg, Height: 1.80 m, BMI: 23.46, Body Fat: 16.32%
+2024-11-08 13:33:43 - Weight: 76.00 kg, Height: 1.80 m, BMI: 23.46, Body Fat: 16.32%
+2025-10-29 11:53:39 - Weight: 75.00 kg, Height: 1.80 m, BMI: 23.15, Body Fat: 16.18%
+2025-10-29 11:57:31 - Weight: 74.00 kg, Height: 1.80 m, BMI: 22.84, Body Fat: 15.81%
